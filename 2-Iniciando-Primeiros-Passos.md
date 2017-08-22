@@ -1,5 +1,6 @@
 # Requisitos 
 * PHP 5, mas é recomendado o 7.
+* Para o banco de dados é usado PDO.
 * Servidor apache2 ou ngix. O ISS precisa de uma configuração especial conforme veremos posteriormente.
 * Editor de texto utf-8.
 * Café.
@@ -25,3 +26,7 @@ Primeiro baixe o projeto, apenas o .htaccess e a pasta pkj é necessário, os de
 `setenv pkj_base  ""` A base do seu banco de dados, alguns bancos de dados isso é simplesmente ignorado.
 
 `setenv pkj_sessao  "database"` Tipo da sessão podendo ser database, javascript e default
+
+#Linha de comando
+Está em teste a linha de comando, então você pode seguir o assistente usando php cmd.php config, lembrando que para isso é preciso ter o php no path ( No windows isso pode ser um pouco complicado ).
+
