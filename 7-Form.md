@@ -13,7 +13,8 @@ Existem algumas funções no pkj que tem ajudam a criar um formulário de forma 
 * upload
 * hidden
 
-´´´php
+````php
+    <?php
     text("nome","placeholder='Seu nome'",6);
     radio("entrega","Casa","entrega","value='1'",3);
     radio("entrega","Buscar","entrega","value='2'",3);
@@ -41,5 +42,5 @@ Existem algumas funções no pkj que tem ajudam a criar um formulário de forma 
         focus("#nome");
         cd($form);
     }
-´´´
+````
 ##falta documentar cada uma
