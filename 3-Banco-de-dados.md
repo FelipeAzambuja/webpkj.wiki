@@ -5,7 +5,7 @@ Você pode usar o método tradicional ou orm, para iniciantes  ou projetos simpl
 //$pessoas será um array [{"id"=>"1","nome"=>"felipe","dtniver"=>"26/08/1989"},{"id"=>"2","nome"=>"felipe","dtniver"=>"26/08/1989"}]
 
 $pessoas = query("select id,nome,data_aniversario as dtniver from pessoas");
-`
+```
 
 * Caso não tenha nenhum registro é retornado `array()`
 * Caso a consulta tenha algum erro é retornado `FALSE` e o erro pode ser obtido com `db_get_error()`
