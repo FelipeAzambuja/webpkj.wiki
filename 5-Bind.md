@@ -49,5 +49,3 @@ Ou se preferir
     ?>
 </form>
 ```
-
-### Falta documentar todos os componentes 
