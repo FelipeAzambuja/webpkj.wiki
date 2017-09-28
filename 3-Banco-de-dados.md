@@ -1,6 +1,7 @@
 # Resumo
 Você pode usar o método tradicional ou orm, para iniciantes  ou projetos simples é recomendado o método tradicional.
-`
+```php
+<?php
 //$pessoas será um array [{"id"=>"1","nome"=>"felipe","dtniver"=>"26/08/1989"},{"id"=>"2","nome"=>"felipe","dtniver"=>"26/08/1989"}]
 
 $pessoas = query("select id,nome,data_aniversario as dtniver from pessoas");
