@@ -20,4 +20,6 @@ time
 datetime,timestamp
 
 @lenght tamanho do campo
-@relation a relação do campo dessa tabela com a classe . campo de outra tabela
+
+
+@relation a relação do campo dessa tabela com a classe . campo de outra tabela neste caso o @var fica a classe da tabela de destino|array
