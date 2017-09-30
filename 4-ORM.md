@@ -23,3 +23,25 @@ datetime,timestamp
 
 
 @relation a relação do campo dessa tabela com a classe . campo de outra tabela neste caso o @var fica a classe da tabela de destino|array
+
+```php
+//Pessoas.class.php
+/**
+ * @autoload
+ * @relation id = Contatos.pessoa
+ * @var Contatos|array
+ */
+ public $contatos;
+```
+
+
+```php
+//Contatos.class.php
+/**
+ * 
+ * @relation pessoa = Pessoas.id
+ * @var Pessoas
+ */
+public $pessoa;
+```
+
