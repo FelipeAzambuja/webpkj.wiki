@@ -45,3 +45,27 @@ datetime,timestamp
 public $pessoa;
 ```
 
+# Outros Relacionamentos
+
+O método magico `__get` pode ser usado para criar um relacionamento personalizado, veja um exemplo : 
+
+```php
+    public function __get($name) {
+        switch ($name) {
+            case "modulos":
+                return col(orm_usuarios_modulos()->select([
+                            "usuario" => $this->id
+                        ]), "modulo");
+                break;
+        }
+    }
+```
+
+Dica: Como a propriedade realmente não existe, você pode declarar ela no inicio da sua classe com um comentário
+```php
+/**
+ * @property Modulos $modulos Description
+ */
+class Usuarios extends \ORM {
+
+```
