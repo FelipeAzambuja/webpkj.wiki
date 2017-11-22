@@ -11,8 +11,6 @@ Primeiro baixe o projeto, apenas o .htaccess e a pasta pkj é necessário, os de
 
 É muito importante a configuração antes de qualquer outra coisa. Todas as informações de configuração está no .htaccess 
 
-`php_value auto_prepend_file  "C:/xampp/htdocs/webpkj/pkj/server/pkjall.php"` Local exato aonde se localiza o arquivo pkjall.php.
-
 `setenv pkj_dateformat "d/m/Y"` formato de data, isto é usado para formatar a data do banco de dados apenas na visualização.
 
 `setenv pkj_servidor "sqlite"` Qual banco de dados você está usando, embora a conexão padrão suporte vários métodos, eu apenas testo no sqlite, postgresql e mysql.
@@ -30,3 +28,11 @@ Primeiro baixe o projeto, apenas o .htaccess e a pasta pkj é necessário, os de
 #Linha de comando
 Está em teste a linha de comando, então você pode seguir o assistente usando php cmd.php config, lembrando que para isso é preciso ter o php no path ( No windows isso pode ser um pouco complicado ).
 
+
+# Estrutura de pastas
+
+A estrutura do framework ficou assim devido a grandes problemas com a localização de arquivos de include.
+
+* `orm` Pasta com as classes do ORM ( `Model` )
+* `pkj` Pasta com o framework, edite com responsabilidade
+* `public` Pasta com os arquivos que compõem sua aplicação ( `View` , `Controller` )
