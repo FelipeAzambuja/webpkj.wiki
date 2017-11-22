@@ -5,7 +5,7 @@ O ORM do webpkj é bem simples e IDE friend, ou seja, o autocomplete funciona. A
 
 Primeiramente você cria uma classe com o nome da tabela e sua primeira letra maiúscula, muito importante usar o extends DBTable 
 ```php
-class Pessoas extends DBTable {
+class Pessoas extends ORM {
 
 ```
 
