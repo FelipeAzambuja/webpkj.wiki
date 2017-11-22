@@ -8,7 +8,7 @@ $pessoas = query("select id,nome,data_aniversario as dtniver from pessoas");
 ```
 
 * Caso não tenha nenhum registro é retornado `array()`
-* Caso a consulta tenha algum erro é retornado `FALSE` e o erro pode ser obtido com `db_get_error()`
+* Caso a consulta tenha algum erro é retornado `FALSE` e o erro pode ser obtido com `db_get_error()` ou `db()->last_error`
 
 # Usando a conexão padrão
 
